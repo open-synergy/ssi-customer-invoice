@@ -21,8 +21,8 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_customer_invoice](ssi_customer_invoice/) | 14.0.1.1.0 |  | Customer Invoice
-[ssi_customer_invoice_operating_unit](ssi_customer_invoice_operating_unit/) | 14.0.1.1.0 |  | Customer Invoice + Operating Unit
+[ssi_customer_invoice](ssi_customer_invoice/) | 14.0.1.1.1 |  | Customer Invoice
+[ssi_customer_invoice_operating_unit](ssi_customer_invoice_operating_unit/) | 14.0.1.1.1 |  | Customer Invoice + Operating Unit
 
 [//]: # (end addons)
 
