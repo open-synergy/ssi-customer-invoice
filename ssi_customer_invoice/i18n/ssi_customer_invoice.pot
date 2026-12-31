@@ -14,6 +14,35 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: ssi_customer_invoice
+#: code:addons/ssi_customer_invoice/models/customer_invoice.py:0
+#, python-format
+msgid ""
+"\n"
+"                Document Type: %s\n"
+"                Context: Cancel document\n"
+"                Database ID: %s\n"
+"                Problem: Document has already received payment\n"
+"                Solution: Undo the reconciliation of the receivable journal\n"
+"                item before cancelling this document\n"
+"                "
+msgstr ""
+
+#. module: ssi_customer_invoice
+#: code:addons/ssi_customer_invoice/models/customer_invoice.py:0
+#, python-format
+msgid ""
+"\n"
+"                Document Type: %s\n"
+"                Context: Finish document\n"
+"                Database ID: %s\n"
+"                Problem: Document is not an unpaid document whose receivable\n"
+"                journal item has been fully reconciled\n"
+"                Solution: Reconcile the receivable journal item of this\n"
+"                document; the transition to Paid then happens automatically\n"
+"                "
+msgstr ""
+
+#. module: ssi_customer_invoice
 #: model:ir.model.fields,field_description:ssi_customer_invoice.field_customer_invoice_line__customer_invoice_id
 #: model:ir.model.fields,field_description:ssi_customer_invoice.field_customer_invoice_tax__customer_invoice_id
 msgid "# Customer Invoice"
