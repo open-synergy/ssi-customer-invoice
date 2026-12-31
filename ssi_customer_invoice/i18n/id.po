@@ -7,12 +7,43 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-customer-"
+"invoice-14/ssi_customer_invoice/id/>\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"Language: id\n"
+
+#. module: ssi_customer_invoice
+#: code:addons/ssi_customer_invoice/models/customer_invoice.py:0
+#, python-format
+msgid ""
+"\n"
+"                Document Type: %s\n"
+"                Context: Cancel document\n"
+"                Database ID: %s\n"
+"                Problem: Document has already received payment\n"
+"                Solution: Undo the reconciliation of the receivable journal\n"
+"                item before cancelling this document\n"
+"                "
+msgstr ""
+
+#. module: ssi_customer_invoice
+#: code:addons/ssi_customer_invoice/models/customer_invoice.py:0
+#, python-format
+msgid ""
+"\n"
+"                Document Type: %s\n"
+"                Context: Finish document\n"
+"                Database ID: %s\n"
+"                Problem: Document is not an unpaid document whose "
+"receivable\n"
+"                journal item has been fully reconciled\n"
+"                Solution: Reconcile the receivable journal item of this\n"
+"                document; the transition to Paid then happens automatically\n"
+"                "
+msgstr ""
 
 #. module: ssi_customer_invoice
 #: model:ir.model.fields,field_description:ssi_customer_invoice.field_customer_invoice_line__customer_invoice_id
@@ -162,8 +193,7 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice__analytic_account_ids
 msgid ""
 "Analytic accounts used by the detail lines of this document. Filled "
-"automatically from the detail lines and never entered directly on the "
-"header."
+"automatically from the detail lines and never entered directly on the header."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -356,8 +386,8 @@ msgstr ""
 #. module: ssi_customer_invoice
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice__allowed_currency_ids
 msgid ""
-"Currencies that may be selected on this document, determined by the currency"
-" selection method configured on the selected Type."
+"Currencies that may be selected on this document, determined by the currency "
+"selection method configured on the selected Type."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -466,8 +496,7 @@ msgstr ""
 #. module: ssi_customer_invoice
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice_type__receivable_account_id
 msgid ""
-"Default receivable account used when posting a customer invoice of this "
-"type."
+"Default receivable account used when posting a customer invoice of this type."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -506,8 +535,8 @@ msgstr ""
 #. module: ssi_customer_invoice
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice_type__product_domain
 msgid ""
-"Domain expression evaluated against product.product to determine the allowed"
-" products. Used when Product Selection Method = Domain."
+"Domain expression evaluated against product.product to determine the allowed "
+"products. Used when Product Selection Method = Domain."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -882,8 +911,7 @@ msgstr ""
 #. module: ssi_customer_invoice
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice__amount_residual
 msgid ""
-"Portion of the total amount still outstanding on the receivable journal "
-"item."
+"Portion of the total amount still outstanding on the receivable journal item."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -1057,8 +1085,8 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice__customer_document_number
 msgid ""
 "Reference number of the original document requested by the customer (e.g. "
-"their own purchase order number), used to cross-check against the customer's"
-" own records."
+"their own purchase order number), used to cross-check against the customer's "
+"own records."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -1193,8 +1221,7 @@ msgstr ""
 #. module: ssi_customer_invoice
 #: model:ir.model.fields,help:ssi_customer_invoice.field_customer_invoice__tax_ids
 msgid ""
-"Tax lines computed automatically from the detail lines (or entered "
-"manually)."
+"Tax lines computed automatically from the detail lines (or entered manually)."
 msgstr ""
 
 #. module: ssi_customer_invoice
@@ -1231,7 +1258,8 @@ msgid ""
 "* Leave '/' to automatically generate number\n"
 "* Change '/' into any number/identifier to manually assign number.\n"
 "  Manual number assignment can be done in 'Draft' state\n"
-"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
 "* Transaction with number other than '/' can not be deleted."
 msgstr ""
 
