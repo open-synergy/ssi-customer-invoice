@@ -46,14 +46,16 @@ class CustomerInvoice(models.Model):
                 and record.operating_unit_id.id
                 not in record.journal_id.operating_unit_ids.ids
             ):
-                error_message = _(
-                    """
+                error_message = (
+                    _(
+                        """
 Context: Check journal against operating unit
 Database ID: %s
 Problem: Journal %s is not allowed for operating unit %s
 Solution: Select a journal that allows this operating unit, or select a \
 different operating unit
 """
+                    )
                     % (
                         record.id,
                         record.journal_id.name,
