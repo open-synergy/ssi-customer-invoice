@@ -1,6 +1,6 @@
 # Create Customer Invoice
 
-> **Module:** ssi_customer_invoice\
+> **Module:** `ssi_customer_invoice`\
 > **Model:** `customer_invoice`\
 > **Menu:** Financial Accounting > Account Receivable > Customer Invoice\
 > **Actor:** user in group `Customer Invoice / User`\
@@ -26,8 +26,10 @@
      **Type**.
    - **Pricelist**: Automatically limited to the pricelists allowed by the selected
      **Type**.
-   - **Journal**: Automatically filled from **Type**. Change if needed.
-   - **Receivable Account**: Automatically filled from **Type**. Change if needed.
+   - **Journal** (on the **Accounting** tab): Automatically filled from **Type**. Change
+     if needed.
+   - **Receivable Account** (on the **Accounting** tab): Automatically filled from
+     **Type**. Change if needed.
 4. Optionally fill in the other fields available in Draft status:
    - **Customer Document Number**: Reference number of the original document requested
      by the customer (e.g. their own purchase order number).

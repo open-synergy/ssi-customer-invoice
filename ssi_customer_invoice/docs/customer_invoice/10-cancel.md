@@ -1,6 +1,6 @@
 # Cancel Customer Invoice
 
-> **Module:** ssi_customer_invoice\
+> **Module:** `ssi_customer_invoice`\
 > **Model:** `customer_invoice`\
 > **Menu:** Financial Accounting > Account Receivable > Customer Invoice\
 > **Actor:** user in group `Customer Invoice / Validator`\

@@ -577,18 +577,23 @@ class CustomerInvoice(models.Model):
         self.ensure_one()
 
         if self.amount_realized > 0.0:
-            error_message = """
+            error_message = (
+                _(
+                    """
                 Document Type: %s
                 Context: Cancel document
                 Database ID: %s
                 Problem: Document has already received payment
                 Solution: Undo the reconciliation of the receivable journal
                 item before cancelling this document
-                """ % (
-                self._description.lower(),
-                self.id,
+                """
+                )
+                % (
+                    self._description.lower(),
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     # I6. Pre-done Hook: Only the Machine May Finish the Document
     @ssi_decorator.pre_done_check()
@@ -610,7 +615,9 @@ class CustomerInvoice(models.Model):
         self.ensure_one()
 
         if self.state != "open" or (self.move_id and not self.realized):
-            error_message = """
+            error_message = (
+                _(
+                    """
                 Document Type: %s
                 Context: Finish document
                 Database ID: %s
@@ -618,11 +625,14 @@ class CustomerInvoice(models.Model):
                 journal item has been fully reconciled
                 Solution: Reconcile the receivable journal item of this
                 document; the transition to Paid then happens automatically
-                """ % (
-                self._description.lower(),
-                self.id,
+                """
+                )
+                % (
+                    self._description.lower(),
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     # J. Decorator: Insert Form Element
     @ssi_decorator.insert_on_form_view()
